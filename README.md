@@ -20,9 +20,8 @@ University of Virginia School of Engineering & Applied Science
     - MCP
     - Pytorch
     - A2A
-2. Begin grinding Leetcode...
-3. Successfully get an internship for Summer 2026!!!
-4. Make it through my third year at UVA
+2. Successfully get an early grad job after graduation!!!
+3. Make it through my fourth year at UVA
 
 ## <img src="https://images.emojiterra.com/google/android-10/512px/2699.png" width=2% height=2%> Skills:
 
